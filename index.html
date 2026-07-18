@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0b1220" />
+  <title>Rise a Pro — Carreira de Futebol</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚽</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Phone frame -->
+    <div class="phone">
+      <!-- Status bar -->
+      <div class="statusbar">
+        <span class="sb-time" id="sbTime">02:46</span>
+        <span class="sb-icons">
+          <span class="sb-ic">🔇</span>
+          <span class="sb-ic">📶</span>
+          <span class="sb-ic" id="sbBattery">🔋72</span>
+        </span>
+      </div>
+
+      <!-- Screen content is injected here -->
+      <main id="screen" class="screen"></main>
+
+      <!-- Bottom navigation -->
+      <nav class="bottomnav" id="bottomnav">
+        <button class="nav-btn" data-screen="pessoal">
+          <span class="nav-ic">👤</span><span class="nav-lbl">Pessoal</span>
+        </button>
+        <button class="nav-btn" data-screen="treino">
+          <span class="nav-ic">🏋️</span><span class="nav-lbl">Treino</span>
+        </button>
+        <button class="nav-btn active" data-screen="partida">
+          <span class="nav-ic">⚽</span><span class="nav-lbl">Partida</span>
+        </button>
+        <button class="nav-btn" data-screen="clube">
+          <span class="nav-ic">🛡️</span><span class="nav-lbl">Clube</span>
+          <span class="nav-badge" id="clubeBadge" hidden>!</span>
+        </button>
+        <button class="nav-btn" data-screen="vida">
+          <span class="nav-ic">💎</span><span class="nav-lbl">Vida</span>
+        </button>
+      </nav>
+    </div>
+
+    <!-- Toast / notification layer -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Modal layer -->
+    <div id="modal" class="modal-overlay" hidden>
+      <div class="modal-card" id="modalCard"></div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/match.js"></script>
+  <script src="js/screens.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
